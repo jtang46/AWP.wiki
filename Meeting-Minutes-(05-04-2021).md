@@ -2,4 +2,3 @@
 ## Attendees: Daniel Yim, Jonathan Tang
 
 * Finish up funcs, load_mask and load_dataset
-* 
